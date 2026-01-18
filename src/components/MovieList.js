@@ -1,12 +1,11 @@
-// components/MovieList.js
 import React from "react";
 import MovieCard from "./MovieCard";
 
 const MovieList = ({ movies }) => {
   return (
-    <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
-      {movies.map((movie, index) => (
-        <MovieCard key={index} movie={movie} />
+    <div style={{ display: "flex", gap: "20px" }}>
+      {movies.map((movie) => (
+        <MovieCard key={movie.id} movie={movie} />
       ))}
     </div>
   );
